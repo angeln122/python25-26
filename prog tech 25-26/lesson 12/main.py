@@ -1,0 +1,3 @@
+from myfunctions import *
+
+triangle()
